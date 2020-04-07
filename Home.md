@@ -36,3 +36,7 @@ All title tags, description tags, ALT tags for images done?
 ## Lighthouse Audit
 
 Should be getting at least greens ideally!
+
+## Configure Netlify to handle A & WWW changes
+
+[https://docs.netlify.com/domains-https/custom-domains/configure-external-dns/#configure-an-apex-domain](https://docs.netlify.com/domains-https/custom-domains/configure-external-dns/#configure-an-apex-domain)
