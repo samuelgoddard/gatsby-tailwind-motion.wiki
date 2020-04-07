@@ -10,11 +10,14 @@
 
 Create _static_ folder, create __redirects_
 
-`/classes.html              	/classes`
-`/team.html					/about`
-`/membership.html			/prices`
-`/contact.html				/contact-find-us`
-`/facilities.html			/mixed-gym`
+
+```
+/classes.html              	/classes
+/team.html					/about
+/membership.html			/prices
+/contact.html				/contact-find-us
+/facilities.html			/mixed-gym
+```
 
 * curl [url]
 See rendered HTML that Google will crawl, check for anomalies
