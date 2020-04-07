@@ -1,15 +1,14 @@
 # GatsbyJS Checklist
 
-* Google Analytics set up, added in
+## Google Analytics set up, added in
 
 `npm install --save gatsby-plugin-google-analytics`
 
 [https://www.gatsbyjs.org/packages/gatsby-plugin-google-analytics/](https://www.gatsbyjs.org/packages/gatsby-plugin-google-analytics/)
 
-*  Redirects added
+## Redirects added
 
 Create _static_ folder, create __redirects_
-
 
 ```
 /classes.html              	/classes
@@ -19,5 +18,5 @@ Create _static_ folder, create __redirects_
 /facilities.html			/mixed-gym
 ```
 
-* curl [url]
+## curl [url]
 See rendered HTML that Google will crawl, check for anomalies
