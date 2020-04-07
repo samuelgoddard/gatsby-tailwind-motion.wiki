@@ -28,3 +28,11 @@ Create env vars in Netlify if necessary
 ## Check for purged CSS that shouldn't be purged
 
 Fix if necessary
+
+## Check your basic SEO
+
+All title tags, description tags, ALT tags for images done?
+
+## Lighthouse Audit
+
+Should be getting at least greens ideally!
