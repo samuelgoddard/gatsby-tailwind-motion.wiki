@@ -20,3 +20,11 @@ Create _static_ folder, create __redirects_
 
 ## curl [url]
 See rendered HTML that Google will crawl, check for anomalies
+
+## Create environment variables, ready for production deployment
+
+Create env vars in Netlify if necessary
+
+## Check for purged CSS that shouldn't be purged
+
+Fix if necessary
